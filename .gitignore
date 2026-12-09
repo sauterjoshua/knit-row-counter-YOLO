@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets / environment variables (e.g. Roboflow API key)
+.env
+.env.*
+!.env.example
+
+# Testing and tooling caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# YOLO / Ultralytics
+# ---------------------------------------------------------------
+# Training and prediction output
+runs/
+
+# Model weights and exports
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.tflite
+*_openvino_model/
+*_saved_model/
+weights/
+
+# Label caches created by Ultralytics
+*.cache
+
+# Experiment tracking
+wandb/
+mlruns/
+
+# ---------------------------------------------------------------
+# Datasets
+# ---------------------------------------------------------------
+datasets/
+# Ignore everything in data/ except dataset config files (e.g. data/stitches.yaml)
+data/**
+!data/*.yaml
+# Dataset exports (Roboflow, Label Studio)
+*.zip
+# Raw camera captures
+captures/
+
+# ---------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
