@@ -1,4 +1,4 @@
-# knit-yolo
+# knit-row-counter-YOLO
 
 Hold your knitting up to the camera and let it count the rows for you.
 
@@ -6,7 +6,7 @@ Hold your knitting up to the camera and let it count the rows for you.
 
 ## Overview
 
-knit-yolo is a computer-vision tool for knitters. You hold your work in progress in front of a camera, and the program detects the individual stitches, counts how many rows you have already knitted and how many stitches each row has. It then checks this against a pattern file you provide (for example "Row 12: +2 stitches") and tells you when it is time to increase or decrease. No more counting rows in your head or with tally marks.
+knit-row-counter-YOLO is a computer-vision tool for knitters. You hold your work in progress in front of a camera, and the program detects the individual stitches, counts how many rows you have already knitted and how many stitches each row has. It then checks this against a pattern file you provide (for example "Row 12: +2 stitches") and tells you when it is time to increase or decrease. No more counting rows in your head or with tally marks.
 
 The first version targets **stockinette fabric in a single, uniform yarn**. Other stitch types come later.
 
